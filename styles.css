@@ -1,0 +1,24 @@
+h1{
+   color:red;
+}
+li{
+   color:green;
+}
+.primary-action {
+  background-color: navy;
+  color: white;
+}
+.task-card {
+  width: 180px;
+  padding: 12px;
+  border: 2px solid navy;
+  margin: 16px;
+}
+.actions {
+  display: flex;
+  gap: 12px;
+  min-height: 8px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
